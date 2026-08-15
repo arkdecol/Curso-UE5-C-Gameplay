@@ -1,2 +1,5 @@
-# Arkde_GameplayCourse_UE5
-Welcome ! This is the repo for the Arkde Course about "Gameplay Programming in UE5 using C++".
+![Alt Text](https://raw.githubusercontent.com/arkdecol/Curso-UE5-C-Gameplay/refs/heads/main/Splashscreen.jpg)
+
+En este repositorio publico encuentas el proyecto que desarrollamos en el curso de Programación de videojuegos con C++ en Unreal Engine de arkde.com con Nicolas Nieto.
+Puedes descargarlo sin importar si eres o no estudiante en ARKDE.
+
